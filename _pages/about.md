@@ -17,28 +17,31 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am Zhaopeng Qiu (邱昭鹏), a Senior Deep Learning Solutions Architect in NVIDIA. Before joining NVIDIA, I worked as a Senior Researcher at Career Science Lab of BOSS Zhipin and Jarvis Lab of Tencent. I obtained Master in Computer Software and Theory from Peking University in 2018, under supervision of Prof. Yasha Wang. Before that, I obtained Bachelor in Software Engineering from Beihang University (BUAA) in 2014. My research works are focused on recommendation, NLP, and medical data mining.
+I am Zhaopeng Qiu (邱昭鹏), a Senior Deep Learning Solutions Architect in NVIDIA. Before joining NVIDIA, I worked as a Senior Researcher at Career Science Lab of BOSS Zhipin and Jarvis Lab of Tencent. I obtained Master in Computer Software and Theory from Peking University in 2018, under supervision of Prof. Yasha Wang. Before that, I obtained Bachelor in Software Engineering from Beihang University (BUAA) in 2014. My research works are focused on recommendation, NLP, medical data mining, and LLM post-training infrastructure.
 
 <!-- My research interest includes neural machine translation and computer vision. I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>). -->
 
 
 # 🔥 News
+- *2026.01*: Our [FP8-RL](https://arxiv.org/abs/2601.18150) technical report is released, a practical FP8 inference stack for LLM reinforcement learning.
+- *2025.05*: &nbsp;🎉 One tutorial is accepted by KDD 2025.
+- *2025.01*: &nbsp;🎉 One paper is accepted by Frontiers of Computer Science.
+- *2024.10*: &nbsp;🎉 Our [LLM4Rec survey](https://link.springer.com/article/10.1007/s11280-024-01291-2) is accepted by World Wide Web journal.
 - *2024.04*: &nbsp;🎉 One paper are accepted by JAMIA (IF=6.4).
 - *2024.04*: &nbsp;🎉 One paper are accepted by TKDE.
 - *2024.03*: &nbsp;🎉 One paper are accepted by TOIS.
 - *2024.01*: &nbsp;🎉 Three papers are accepted by WWW 2024.
-- *2023.12*: &nbsp;🎉 Two papers are accepted by AAAI 2024.
-- *2023.09*: Join NVIDIA.
-- *2023.08*: &nbsp;🎉 One paper is accepted by CIKM 2023.
-- *2023.06*: Our [LLM4Rec survey]((https://arxiv.org/abs/2305.19860)) has been released. It is the first comprehensive and up-to-date review specifically dedicated to generative LLMs for recommender systems.
 
 # 📝 Publications 
 
 > *\* → Equal contribution; <span class="underlined">The intern under my supervision</span>*
 
+- ``KDD 2025`` [Practical Guidance and Tutorial on Incentivizing Reasoning in LLMs using Distillation and Reinforcement Learning](/), **Zhaopeng Qiu**, Jingqi Zhang, Shuang Yu, Shuai Zhang, Junjie Lai
+- ``FCS`` [Exploiting Large Language Model with Reinforcement Learning for Generative Job Recommendations](/), <span class="underlined">Zhi Zheng</span>\*, **Zhaopeng Qiu\***, Chen Zhu, Xiao Hu, <span class="underlined">Likang Wu</span>, Yang Song, Hengshu Zhu, Hui Xiong
 - ``JAMIA`` [Large language models leverage external knowledge to extend clinical insight beyond language boundaries](/) Jiageng Wu, Xian Wu, **Zhaopeng Qiu**, Minghui Li, Shixu Lin, Yingying Zhang, Yefeng Zheng, Changzheng Yuan, Jie Yang
 - ``TKDE`` [Bilateral Multi-Behavior Modeling for Reciprocal Recommendation in Online Recruitment](/) Zhi Zheng, Xiao Hu, **Zhaopeng Qiu**, Yuan Cheng, Shanshan Gao, Yang Song, Hengshu Zhu, Hui Xiong
 - ``TOIS`` [Distributional Fairness-aware Recommendation](/), Hao Yang, Xian Wu, **Zhaopeng Qiu**, Yefeng Zheng, Xu Chen
+- ``WWWJ`` [A Survey on Large Language Models for Recommendation](https://link.springer.com/article/10.1007/s11280-024-01291-2), <span class="underlined">Likang Wu</span>\*, <span class="underlined">Zhi Zheng</span>\*, **Zhaopeng Qiu\***, Hao Wang, Hongchao Gu, Tingjia Shen, Chuan Qin, Chen Zhu, Hengshu Zhu, Qi Liu, Hui Xiong, Enhong Chen
 - ``WWW 2024`` [Harnessing Large Language Models for Text-Rich Sequential Recommendation](/), Zhi Zheng, Wen Shuo Chao, **Zhaopeng Qiu**, Hengshu Zhu, Hui Xiong
 - ``WWW 2024`` [Causally Debiased Time-aware Recommendation](/), Lei Wang, Chen Ma, Xian Wu, **Zhaopeng Qiu**, Yefeng Zheng, Xu Chen
 - ``WWW 2024`` [GraphLeak: Patient Record Leakage through Gradients with Knowledge Graph	](/), Xi Zhang, Weifan Guan, Jiahao Lu, **Zhaopeng Qiu**, Jian Cheng, Xian Wu and Yefeng Zheng
@@ -60,8 +63,7 @@ I am Zhaopeng Qiu (邱昭鹏), a Senior Deep Learning Solutions Architect in NVI
 - ``TMC 2018`` [HyTasker: Hybrid Task Allocation in Mobile Crowd Sensing](/), Jiangtao Wang, Feng Wang, Yasha Wang, Leye Wang, **Zhaopeng Qiu**, Daqing Zhang, Bin Guo, Q. Lv
 
 ## Pre-Prints
-- [Generative Job Recommendations with Large Language Model](https://arxiv.org/pdf/2307.02157), <span class="underlined">Zhi Zheng</span>\*, **Zhaopeng Qiu\***, Xiao Hu, <span class="underlined">Likang Wu</span>, Hengshu Zhu, Hui Xiong
-- [A Survey on Large Language Models for Recommendation](https://arxiv.org/abs/2305.19860), <span class="underlined">Likang Wu</span>\*, <span class="underlined">Zhi Zheng</span>\*, **Zhaopeng Qiu\***, Hao Wang, Hongchao Gu, Tingjia Shen, Chuan Qin, Chen Zhu, Hengshu Zhu, Qi Liu, Hui Xiong, Enhong Chen
+- [FP8-RL: A Practical and Stable Low-Precision Stack for LLM Reinforcement Learning](https://arxiv.org/abs/2601.18150), **Zhaopeng Qiu**, Shuang Yu, Jingqi Zhang, Shuai Zhang, Xue Huang, Jingyi Yang, Junjie Lai
 
 
 # 🎖 Honors and Awards
